@@ -1,0 +1,213 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f0f2f5;
+    color: #000;
+    transition: all 0.3s ease;
+}
+
+#themeToggle {
+    padding: 0.3rem 0.3rem;
+    border-radius: 50px;
+    /* background-color: #9daab7; */
+    border: 1px solid gray;
+}
+
+
+
+#logoutBtn {
+    padding: 0.3rem 0.3rem;
+    border-radius: 50px;
+    border: 1px solid gray;
+}
+
+.auth-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.card {
+    background: #fff;
+    padding: 20px 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+    width: 50%;
+    margin: 0 auto;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.feedCard {
+    width: 90%;
+}
+
+.card h2 {
+    margin-bottom: 15px;
+}
+
+.card input,
+.card textarea,
+.card select {
+    width: 90%;
+    padding: 8px;
+    margin: 8px 0;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+.card button {
+    padding: 8px 16px;
+    border: none;
+    border-radius: 6px;
+    background: #1877f2;
+    color: #fff;
+    cursor: pointer;
+    margin-top: 10px;
+    width: 90%;
+}
+
+.card button:hover {
+    background: #145dbf;
+}
+
+.card p {
+    margin-top: 10px;
+}
+
+.card span {
+    color: #1877f2;
+    cursor: pointer;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background: #fff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+header .logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #1877f2;
+}
+
+header .user-menu {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    max-width: 800px;
+    margin: 20px auto;
+}
+
+.feed {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.create-post textarea {
+    width: 100%;
+    height: 80px;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    resize: none;
+}
+
+
+.create-post .options {
+    /* display: flex; */
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.create-post input {
+    flex: 1;
+    padding: 8px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+.post {
+    background: #fff;
+    padding: 10px;
+    border-radius: 8px;
+    box-shadow: 0 1px 5px rgba(0, 0, 0, 0.1);
+}
+
+.post img {
+    width: 100%;
+    margin-top: 10px;
+    border-radius: 6px;
+}
+
+.post-actions {
+    display: flex;
+    gap: 15px;
+    margin-top: 8px;
+    font-size: 14px;
+    cursor: pointer;
+    color: #555;
+}
+
+.post-actions span:hover {
+    color: #1877f2;
+}
+
+body.dark-mode {
+    background: #18191A;
+    color: #E4E6EB;
+}
+
+body.dark-mode header,
+body.dark-mode .card,
+body.dark-mode .post {
+    background: #242526;
+    color: #E4E6EB;
+}
+
+body.dark-mode input,
+body.dark-mode textarea,
+body.dark-mode select {
+    background: #3A3B3C;
+    color: #E4E6EB;
+    border: 1px solid #555;
+}
+
+.feed-Post {
+    width: 90%;
+    display: flex;
+    margin: 0 auto;
+
+}
+
+.feed-Post div {
+    width: 100%;
+    
+}
+
+
+@media(max-width:600px) {
+    .container {
+        width: 95%;
+    }
+}
